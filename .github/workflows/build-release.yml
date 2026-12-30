@@ -87,9 +87,12 @@ jobs:
           cp "$APK_SOURCE" dist/release.apk
           ls -lh dist/release.apk
 
-          APKSIGNER=$(find "$ANDROID_SDK_ROOT/build-tools" -name apksigner 2>/dev/null | sort -V | tail -n 1 || true)
-          if [ -n "$APKSIGNER" ]; then
-            "$APKSIGNER" verify --print-certs dist/release.apk
+          SDK_DIR="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          if [ -n "$SDK_DIR" ] && [ -d "$SDK_DIR/build-tools" ]; then
+            APKSIGNER=$(find "$SDK_DIR/build-tools" -name apksigner 2>/dev/null | sort -V | tail -n 1 || true)
+            if [ -n "$APKSIGNER" ]; then
+              "$APKSIGNER" verify --print-certs dist/release.apk
+            fi
           fi
 
       - name: Upload release.apk Artifact
