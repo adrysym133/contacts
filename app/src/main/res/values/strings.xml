@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">دفتر</string>
+    <string name="launcher_contacts">جهات الاتصال</string>
+    <string name="launcher_dialer">الهاتف</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_clear">مسح</string>
+    <string name="cd_call">اتصال</string>
+    <string name="cd_end_call">إنهاء المكالمة</string>
+    <string name="cd_answer_call">رد على المكالمة</string>
+    <string name="cd_decline_call">رفض المكالمة</string>
+    <string name="cd_backspace">حذف رقم</string>
+    <string name="cd_add_contact">إضافة جهة اتصال</string>
+    <string name="cd_edit_contact">تعديل جهة الاتصال</string>
+    <string name="cd_delete_contact">حذف جهة الاتصال</string>
+    <string name="cd_favorite">مفضلة</string>
+    <string name="cd_encrypted_badge">اسم مشفّر للخصوصية</string>
+    <string name="cd_sim_selector">اختيار شريحة الاتصال</string>
+    <string name="cd_speaker">مكبر الصوت</string>
+    <string name="cd_mute">كتم الميكروفون</string>
+    <string name="cd_hold">تعليق المكالمة</string>
+    <string name="cd_keypad">لوحة الأرقام</string>
+    <string name="cd_voice_changer">تغيير الصوت</string>
+    <string name="cd_in_call_search">بحث ذكي داخل المكالمة</string>
+    <string name="cd_share_vcard">مشاركة جهة الاتصال</string>
+    <string name="notification_channel_calls">المكالمات الواردة والجارية</string>
+    <string name="notification_channel_missed">المكالمات الفائتة</string>
+</resources>

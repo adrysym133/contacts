@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Daftar</string>
+    <string name="launcher_contacts">Contacts</string>
+    <string name="launcher_dialer">Phone</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_call">Call</string>
+    <string name="cd_end_call">End call</string>
+    <string name="cd_answer_call">Answer call</string>
+    <string name="cd_decline_call">Decline call</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_add_contact">Add contact</string>
+    <string name="cd_edit_contact">Edit contact</string>
+    <string name="cd_delete_contact">Delete contact</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_encrypted_badge">Privacy-encrypted name</string>
+    <string name="cd_sim_selector">Select SIM card</string>
+    <string name="cd_speaker">Speakerphone</string>
+    <string name="cd_mute">Mute microphone</string>
+    <string name="cd_hold">Hold call</string>
+    <string name="cd_keypad">Keypad</string>
+    <string name="cd_voice_changer">Voice changer</string>
+    <string name="cd_in_call_search">Smart in-call search</string>
+    <string name="cd_share_vcard">Share contact</string>
+    <string name="notification_channel_calls">Incoming and Active Calls</string>
+    <string name="notification_channel_missed">Missed Calls</string>
+</resources>

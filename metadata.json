@@ -1,0 +1,6 @@
+{
+  "name": "دفتر",
+  "description": "تطبيق جهات الاتصال والهاتف الافتراضي بالعربية مع دعم بطاقتي SIM وتشفير الأسماء وتغيير الصوت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
